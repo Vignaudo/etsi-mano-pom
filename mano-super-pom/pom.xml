@@ -78,7 +78,7 @@
 		<com.ubiqube.springdoc.version>3.0.1</com.ubiqube.springdoc.version>
 		<com.ubiqube.swagger3.version>2.2.56</com.ubiqube.swagger3.version>
 		<com.ubiqube.testcontainers.version>1.21.4</com.ubiqube.testcontainers.version>
-		<com.ubiqube.wiremock3.version>3.13.2</com.ubiqube.wiremock3.version>
+		<com.ubiqube.wiremock3.version>3.13.3</com.ubiqube.wiremock3.version>
 		<!-- Deprecated ? -->
 		<version.alarm-client>4.0.1-SNAPSHOT</version.alarm-client>
 		<version.auth-api>4.0.1-SNAPSHOT</version.auth-api>
